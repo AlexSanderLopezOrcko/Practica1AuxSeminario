@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# build output and coverage
+dist/
+coverage/
+
+# runtime data (personal expenses stored by the persistent repository)
+data/
+
+# environment files and logs
+.env
+.env.*
+*.log
+
+# editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
